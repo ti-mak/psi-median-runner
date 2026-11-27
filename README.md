@@ -24,4 +24,10 @@ The key is stored only in your own browser (localStorage) and is sent only to Go
 
 ---
 
+## Themes
+
+Pick a colour theme (Orange or Blue) and light or dark mode from the top bar. Both choices are remembered in your browser, and downloaded reports use the theme you're viewing.
+
+To add a colour theme, add an entry to `BRANDS` in `index.html` and a dark and light CSS block for `:root[data-brand="your-id"]`.
+
 © Created by Timak
